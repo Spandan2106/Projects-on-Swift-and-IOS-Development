@@ -5,7 +5,6 @@ struct Passenger {
     let seatNumber: String
     let ticketPrice: Double
 }
-
 class Flight {
     let flightNumber: String
     let destination: String
