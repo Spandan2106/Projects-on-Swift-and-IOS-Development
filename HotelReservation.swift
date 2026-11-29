@@ -42,7 +42,6 @@ class Hotel {
 
         print("Enter guest name:")
         let name = readLine() ?? ""
-
         if name.isEmpty {
             print("Guest name cannot be empty.")
             return
