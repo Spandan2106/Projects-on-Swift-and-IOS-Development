@@ -1,5 +1,4 @@
 import Foundation
-
 struct Product {
     var id: Int
     var name: String
