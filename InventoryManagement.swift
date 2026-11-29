@@ -101,7 +101,6 @@ let inventory = Inventory()
 
 while true {
     print("""
-
     ===== INVENTORY MANAGEMENT =====
     1. Add Product
     2. Display Products
