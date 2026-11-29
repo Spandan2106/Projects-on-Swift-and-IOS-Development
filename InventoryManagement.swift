@@ -86,7 +86,6 @@ class Inventory {
     func removeProduct() {
         print("Enter product ID:")
         let id = Int(readLine() ?? "") ?? 0
-
         guard let index = products.firstIndex(where: { $0.id == id }) else {
             print("Product not found.")
             return
