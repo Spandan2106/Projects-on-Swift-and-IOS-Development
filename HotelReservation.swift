@@ -16,7 +16,6 @@ class Hotel {
     ]
 
     private var reservations: [Int: String] = [:]
-
     func displayRooms() {
         print("\n--- Room List ---")
         for room in rooms {
