@@ -40,7 +40,6 @@ class TaskBoard {
         tasks[nextID] = task
         print("Created Task #\(nextID): '\(title)' [Priority: \(priority.rawValue)]")
         nextID += 1
-    }
     }   
     func updateStatus(id: Int, newStatus: TaskStatus) {
         guard var task = tasks[id] else {
