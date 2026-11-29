@@ -56,7 +56,6 @@ class BankAccount {
         }
 
         print("\n--- Transaction History ---")
-
         for (index, transaction) in transactions.enumerated() {
             let type: String
             switch transaction.type {
