@@ -59,7 +59,6 @@ class ShoppingCart {
             print("Cart is empty. Nothing to checkout.")
             return
         }
-        
         }   
         print("\n=== Checkout Receipt ===")
         var rawTotal = 0.0
