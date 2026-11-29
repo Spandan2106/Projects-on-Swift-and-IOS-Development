@@ -18,7 +18,6 @@ class BankAccount {
     func deposit() {
         print("Enter amount to deposit:")
         let amount = Double(readLine() ?? "") ?? 0
-
         if amount <= 0 {
             print("Invalid amount.")
             return
