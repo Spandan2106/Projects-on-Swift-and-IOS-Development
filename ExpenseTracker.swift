@@ -47,7 +47,6 @@ class ExpenseTracker {
     }
 }
 let tracker = ExpenseTracker()
-
 while true {
     print("""
     ===== EXPENSE TRACKER =====
