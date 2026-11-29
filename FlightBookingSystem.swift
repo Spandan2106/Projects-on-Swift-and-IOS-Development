@@ -43,7 +43,6 @@ class Flight {
         let refund = passenger.ticketPrice * 0.80 // 80% refund policy
         print("Cancelled Booking \(bookingID) for \(passenger.name). Seat \(passenger.seatNumber) released. Refund: $\(String(format: "%.2f", refund))")
     }
-    
     }   
     func printManifest() {
         print("\n--- Flight \(flightNumber) to \(destination) ---")
