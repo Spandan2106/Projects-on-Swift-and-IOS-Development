@@ -61,7 +61,6 @@ class TaskBoard {
         print("---------------------------------------\n")
     }
 }
-
 // Example Usage
 let board = TaskBoard()
 board.createTask(title: "Refactor BankingLedger", priority: .medium)
