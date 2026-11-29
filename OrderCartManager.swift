@@ -65,7 +65,6 @@ class ShoppingCart {
         for (_, item) in items {
             print("\(item.product.name) (x\(item.quantity)) - $\(String(format: "%.2f", item.subtotal))")
             rawTotal += item.subtotal
-        }
         }        
         let discountAmount = rawTotal * (discountPercentage / 100.0)
         let finalTotal = rawTotal - discountAmount        
