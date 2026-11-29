@@ -66,7 +66,6 @@ class BankAccount {
             case .withdrawal:
                 type = "Withdrawal"
             }
-
             print("\(index + 1). \(type) | ₹\(transaction.amount) | \(transaction.description)")
         }
     }
