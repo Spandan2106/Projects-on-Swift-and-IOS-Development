@@ -110,7 +110,6 @@ while true {
     5. Remove Product
     6. Exit
     """)
-
     print("Enter choice:")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
