@@ -33,6 +33,7 @@ class Flight {
         print("Confirmed: \(passengerName) booked Seat \(seat) on Flight \(flightNumber) (ID: \(bookingID)).")
     }
     
+    }    
     func cancelBooking(bookingID: String) {
         guard let passenger = bookings.removeValue(forKey: bookingID) else {
             print("Cancellation Failed: Booking ID \(bookingID) not found.")
