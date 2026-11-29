@@ -1,5 +1,4 @@
 import Foundation
-
 struct Expense {
     var title: String
     var amount: Double
