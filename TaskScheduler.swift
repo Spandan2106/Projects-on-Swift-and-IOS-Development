@@ -33,7 +33,6 @@ struct WorkTask {
 
 class TaskBoard {
     private var tasks: [Int: WorkTask] = [:]
-    private var nextID: Int = 1
     private var nextID: Int = 1   
     func createTask(title: String, priority: Priority) {
         let task = WorkTask(id: nextID, title: title, priority: priority, status: .pending)
