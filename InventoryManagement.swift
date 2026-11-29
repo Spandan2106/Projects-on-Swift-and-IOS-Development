@@ -6,7 +6,6 @@ struct Product {
     var price: Double
     var quantity: Int
 }
-
 class Inventory {
     private var products: [Product] = []
     func addProduct() {
