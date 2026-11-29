@@ -90,7 +90,6 @@ let manager = StudentManager()
 
 while true {
     print("""
-
     ===== STUDENT GRADE MANAGER =====
     1. Add Student
     2. Display All Students
