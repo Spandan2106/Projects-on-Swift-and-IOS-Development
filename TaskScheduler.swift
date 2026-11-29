@@ -1,5 +1,4 @@
 import Foundation
-
 enum Priority: String, Comparable {
     case low = "Low"
     case medium = "Medium"
