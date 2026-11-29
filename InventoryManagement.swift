@@ -91,7 +91,6 @@ class Inventory {
             print("Product not found.")
             return
         }
-
         products.remove(at: index)
         print("Product removed successfully.")
     }
