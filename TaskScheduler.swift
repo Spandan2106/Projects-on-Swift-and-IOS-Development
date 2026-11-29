@@ -4,6 +4,7 @@ enum Priority: String, Comparable {
     case low = "Low"
     case medium = "Medium"
     case high = "High"
+    case high = "High"    
     private var rank: Int {
         switch self {
         case .low: return 1
