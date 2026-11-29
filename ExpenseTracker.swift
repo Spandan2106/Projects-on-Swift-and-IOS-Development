@@ -76,7 +76,6 @@ while true {
     default:
         print("Invalid choice.")
     }
-
     if choice == 5 {
         break
     }
