@@ -39,7 +39,6 @@ class ShoppingCart {
         } else {
             print("Error: Item not found in cart.")
         }
-    }
     }    
     func applyCoupon(code: String) {
         switch code.uppercased() {
