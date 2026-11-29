@@ -78,7 +78,6 @@ class Inventory {
             print("Invalid quantity.")
             return
         }
-
         products[index].quantity = quantity
         print("Stock updated successfully.")
     }
