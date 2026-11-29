@@ -50,7 +50,6 @@ let tracker = ExpenseTracker()
 
 while true {
     print("""
-
     ===== EXPENSE TRACKER =====
     1. Add Expense
     2. Display Expenses
