@@ -41,6 +41,7 @@ class ShoppingCart {
         }
     }
     
+    }    
     func applyCoupon(code: String) {
         switch code.uppercased() {
         case "SWIFT10":
