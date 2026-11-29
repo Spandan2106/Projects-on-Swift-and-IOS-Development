@@ -23,7 +23,6 @@ enum TaskStatus: String {
     case inProgress = "In Progress"
     case completed = "Completed"
 }
-
 struct WorkTask {
     let id: Int
     var title: String
