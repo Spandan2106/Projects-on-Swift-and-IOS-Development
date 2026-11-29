@@ -18,7 +18,6 @@ class Inventory {
             print("Product ID already exists.")
             return
         }
-
         print("Enter product name:")
         let name = readLine() ?? ""
         print("Enter price:")
