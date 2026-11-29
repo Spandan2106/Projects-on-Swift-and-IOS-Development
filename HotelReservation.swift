@@ -100,7 +100,6 @@ while true {
     4. Cancel Reservation
     5. Exit
     """)
-
     print("Enter choice:")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
