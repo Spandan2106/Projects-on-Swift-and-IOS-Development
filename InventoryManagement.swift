@@ -21,7 +21,6 @@ class Inventory {
 
         print("Enter product name:")
         let name = readLine() ?? ""
-
         print("Enter price:")
         let price = Double(readLine() ?? "") ?? 0
         print("Enter quantity:")
