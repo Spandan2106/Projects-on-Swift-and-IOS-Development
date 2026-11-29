@@ -70,7 +70,6 @@ class Inventory {
             print("Product not found.")
             return
         }
-
         print("Enter new quantity:")
         let quantity = Int(readLine() ?? "") ?? -1
         if quantity < 0 {
