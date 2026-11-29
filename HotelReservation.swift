@@ -47,7 +47,6 @@ class Hotel {
             print("Guest name cannot be empty.")
             return
         }
-
         rooms[index].isBooked = true
         reservations[roomNumber] = name
 
