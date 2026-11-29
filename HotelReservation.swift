@@ -103,7 +103,6 @@ while true {
 
     print("Enter choice:")
     let choice = Int(readLine() ?? "") ?? 0
-
     switch choice {
     case 1:
         hotel.displayRooms()
