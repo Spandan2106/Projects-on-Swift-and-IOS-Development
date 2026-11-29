@@ -34,7 +34,6 @@ class ATM {
 let atm = ATM(balance: 10000)
 while true {
     print("""
-
     ===== ATM MENU =====
     1. Check Balance
     2. Deposit Money
