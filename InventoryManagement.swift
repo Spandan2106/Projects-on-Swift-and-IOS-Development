@@ -36,7 +36,6 @@ class Inventory {
         products.append(Product(id: id, name: name, price: price, quantity: quantity))
         print("Product added successfully.")
     }
-
     func displayProducts() {
         if products.isEmpty {
             print("Inventory is empty.")
