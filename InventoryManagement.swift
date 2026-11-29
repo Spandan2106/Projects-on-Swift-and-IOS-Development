@@ -52,7 +52,6 @@ class Inventory {
     func searchProduct() {
         print("Enter product ID:")
         let id = Int(readLine() ?? "") ?? 0
-
         if let product = products.first(where: { $0.id == id }) {
             print("Name: \(product.name)")
             print("Price: ₹\(product.price)")
