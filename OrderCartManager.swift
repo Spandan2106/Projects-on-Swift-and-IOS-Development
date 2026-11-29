@@ -70,6 +70,7 @@ class ShoppingCart {
         let discountAmount = rawTotal * (discountPercentage / 100.0)
         let finalTotal = rawTotal - discountAmount
         
+        let finalTotal = rawTotal - discountAmount        
         print("------------------------")
         print("Subtotal: $\(String(format: "%.2f", rawTotal))")
         print("Discount (\(Int(discountPercentage))%): -$\(String(format: "%.2f", discountAmount))")
