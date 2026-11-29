@@ -24,7 +24,6 @@ class Inventory {
 
         print("Enter price:")
         let price = Double(readLine() ?? "") ?? 0
-
         print("Enter quantity:")
         let quantity = Int(readLine() ?? "") ?? 0
         if price <= 0 || quantity < 0 {
