@@ -54,7 +54,6 @@ class BankAccount {
             print("No transactions recorded.")
             return
         }
-
         print("\n--- Transaction History ---")
         for (index, transaction) in transactions.enumerated() {
             let type: String
