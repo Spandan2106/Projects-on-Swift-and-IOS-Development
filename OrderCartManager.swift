@@ -23,7 +23,6 @@ class ShoppingCart {
             print("Error: Quantity must be greater than zero.")
             return
         }
-        
         if var existing = items[product.id] {
             existing.quantity += quantity
             items[product.id] = existing
