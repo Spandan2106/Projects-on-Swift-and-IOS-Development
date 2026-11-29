@@ -27,7 +27,6 @@ class Inventory {
 
         print("Enter quantity:")
         let quantity = Int(readLine() ?? "") ?? 0
-
         if price <= 0 || quantity < 0 {
             print("Invalid price or quantity.")
             return
