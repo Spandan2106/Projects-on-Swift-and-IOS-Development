@@ -4,7 +4,6 @@ enum TransactionType {
     case deposit
     case withdrawal
 }
-
 struct Transaction {
     var type: TransactionType
     var amount: Double
