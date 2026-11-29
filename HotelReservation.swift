@@ -60,7 +60,6 @@ class Hotel {
             print("No reservations found.")
             return
         }
-
         print("\n--- Reservations ---")
         for (roomNumber, guest) in reservations.sorted(by: { $0.key < $1.key }) {
             print("Room: \(roomNumber) | Guest: \(guest)")
