@@ -75,7 +75,6 @@ class ContactBook {
     }
 }
 let book = ContactBook()
-
 while true {
     print("""
     ===== CONTACT BOOK =====
