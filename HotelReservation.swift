@@ -5,7 +5,6 @@ struct Room {
     var price: Double
     var isBooked: Bool
 }
-
 class Hotel {
     private var rooms: [Room] = [
         Room(roomNumber: 101, roomType: "Standard", price: 1500, isBooked: false),
