@@ -1,5 +1,4 @@
 import Foundation
-
 enum TransactionType {
     case deposit
     case withdrawal
