@@ -98,7 +98,6 @@ class Inventory {
 }
 
 let inventory = Inventory()
-
 while true {
     print("""
     ===== INVENTORY MANAGEMENT =====
