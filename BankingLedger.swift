@@ -48,7 +48,6 @@ class BankAccount {
     func showBalance() {
         print("Current Balance: ₹\(balance)")
     }
-
     func showTransactions() {
         if transactions.isEmpty {
             print("No transactions recorded.")
