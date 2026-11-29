@@ -5,7 +5,6 @@ struct Product {
     let name: String
     let price: Double
 }
-
 struct CartItem {
     let product: Product
     var quantity: Int
