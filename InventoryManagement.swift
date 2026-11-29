@@ -73,7 +73,6 @@ class Inventory {
 
         print("Enter new quantity:")
         let quantity = Int(readLine() ?? "") ?? -1
-
         if quantity < 0 {
             print("Invalid quantity.")
             return
