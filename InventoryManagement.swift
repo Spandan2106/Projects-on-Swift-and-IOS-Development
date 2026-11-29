@@ -42,7 +42,6 @@ class Inventory {
             print("Inventory is empty.")
             return
         }
-
         print("\n--- Inventory ---")
         for product in products {
             print("ID: \(product.id) | Name: \(product.name) | Price: ₹\(product.price) | Stock: \(product.quantity)")
