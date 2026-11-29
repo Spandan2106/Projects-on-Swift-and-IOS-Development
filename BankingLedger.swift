@@ -76,7 +76,6 @@ let account = BankAccount()
 
 while true {
     print("""
-
     ===== BANKING LEDGER =====
     1. Deposit
     2. Withdraw
