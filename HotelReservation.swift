@@ -83,7 +83,6 @@ class Hotel {
 
         rooms[index].isBooked = false
         reservations.removeValue(forKey: roomNumber)
-
         print("Reservation cancelled successfully.")
     }
 }
