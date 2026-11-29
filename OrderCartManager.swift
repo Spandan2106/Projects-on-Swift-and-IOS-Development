@@ -13,7 +13,6 @@ struct CartItem {
         return product.price * Double(quantity)
     }
 }
-
 class ShoppingCart {
     private var items: [String: CartItem] = [:]
     private var discountPercentage: Double = 0.0   
