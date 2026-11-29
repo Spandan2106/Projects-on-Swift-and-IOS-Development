@@ -14,7 +14,6 @@ class Flight {
         self.flightNumber = flightNumber
         self.destination = destination
         self.availableSeats = Set(seats)
-    
     }   
     func bookSeat(passengerName: String, seatNumber: String, price: Double) {
         let seat = seatNumber.uppercased()
