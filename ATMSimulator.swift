@@ -30,7 +30,6 @@ class ATM {
         }
     }
 }
-
 let atm = ATM(balance: 10000)
 while true {
     print("""
