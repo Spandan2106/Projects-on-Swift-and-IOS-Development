@@ -58,7 +58,6 @@ class Flight {
         print("------------------------------------------\n")
     }
 }
-
 // Example Usage
 let flight = Flight(flightNumber: "AI-702", destination: "Bengaluru", seats: ["1A", "1B", "2A", "2B"])
 flight.bookSeat(passengerName: "Spandan Das", seatNumber: "1A", price: 150.0)
