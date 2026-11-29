@@ -26,7 +26,6 @@ class BankAccount {
 
         balance += amount
         transactions.append(Transaction(type: .deposit, amount: amount, description: "Deposit"))
-
         print("Deposit successful.")
     }
     func withdraw() {
