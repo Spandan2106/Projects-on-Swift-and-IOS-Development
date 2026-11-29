@@ -14,7 +14,6 @@ struct Transaction {
 class BankAccount {
     private var balance: Double = 0
     private var transactions: [Transaction] = []
-
     func deposit() {
         print("Enter amount to deposit:")
         let amount = Double(readLine() ?? "") ?? 0
