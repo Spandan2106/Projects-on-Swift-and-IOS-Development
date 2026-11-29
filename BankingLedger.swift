@@ -73,7 +73,6 @@ class BankAccount {
 }
 
 let account = BankAccount()
-
 while true {
     print("""
     ===== BANKING LEDGER =====
