@@ -59,7 +59,6 @@ class BankAccount {
 
         for (index, transaction) in transactions.enumerated() {
             let type: String
-
             switch transaction.type {
             case .deposit:
                 type = "Deposit"
