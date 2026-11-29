@@ -89,7 +89,6 @@ class Hotel {
 }
 
 let hotel = Hotel()
-
 while true {
     print("""
     ===== HOTEL RESERVATION =====
