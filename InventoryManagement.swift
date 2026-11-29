@@ -9,7 +9,6 @@ struct Product {
 
 class Inventory {
     private var products: [Product] = []
-
     func addProduct() {
         print("Enter product ID:")
         let id = Int(readLine() ?? "") ?? 0
