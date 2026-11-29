@@ -60,6 +60,7 @@ class ShoppingCart {
             return
         }
         
+        }   
         print("\n=== Checkout Receipt ===")
         var rawTotal = 0.0
         for (_, item) in items {
