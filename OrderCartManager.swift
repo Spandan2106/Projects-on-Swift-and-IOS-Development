@@ -18,6 +18,7 @@ class ShoppingCart {
     private var items: [String: CartItem] = [:]
     private var discountPercentage: Double = 0.0
     
+    private var discountPercentage: Double = 0.0   
     func addItem(product: Product, quantity: Int) {
         guard quantity > 0 else {
             print("Error: Quantity must be greater than zero.")
