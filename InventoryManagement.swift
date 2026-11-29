@@ -32,7 +32,6 @@ class Inventory {
             print("Invalid price or quantity.")
             return
         }
-
         products.append(Product(id: id, name: name, price: price, quantity: quantity))
         print("Product added successfully.")
     }
