@@ -96,7 +96,6 @@ class Inventory {
         print("Product removed successfully.")
     }
 }
-
 let inventory = Inventory()
 while true {
     print("""
