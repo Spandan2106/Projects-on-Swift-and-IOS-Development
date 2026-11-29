@@ -87,7 +87,6 @@ while true {
     5. Delete Contact
     6. Exit
     """)
-
     print("Enter choice: ")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
