@@ -70,7 +70,6 @@ class Hotel {
     func cancelReservation() {
         print("Enter room number:")
         let roomNumber = Int(readLine() ?? "") ?? 0
-
         guard let index = rooms.firstIndex(where: { $0.roomNumber == roomNumber }) else {
             print("Room does not exist.")
             return
