@@ -1,5 +1,4 @@
 import Foundation
-
 struct Room {
     var roomNumber: Int
     var roomType: String
