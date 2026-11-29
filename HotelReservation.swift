@@ -19,7 +19,6 @@ class Hotel {
 
     func displayRooms() {
         print("\n--- Room List ---")
-
         for room in rooms {
             let status = room.isBooked ? "Booked" : "Available"
             print("Room: \(room.roomNumber) | Type: \(room.roomType) | Price: ₹\(room.price) | \(status)")
