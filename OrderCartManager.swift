@@ -67,6 +67,7 @@ class ShoppingCart {
             rawTotal += item.subtotal
         }
         
+        }        
         let discountAmount = rawTotal * (discountPercentage / 100.0)
         let finalTotal = rawTotal - discountAmount        
         print("------------------------")
