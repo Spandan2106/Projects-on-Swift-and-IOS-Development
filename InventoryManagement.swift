@@ -82,7 +82,6 @@ class Inventory {
         products[index].quantity = quantity
         print("Stock updated successfully.")
     }
-
     func removeProduct() {
         print("Enter product ID:")
         let id = Int(readLine() ?? "") ?? 0
