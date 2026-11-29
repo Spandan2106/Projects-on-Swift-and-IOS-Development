@@ -30,7 +30,6 @@ struct WorkTask {
     var priority: Priority
     var status: TaskStatus
 }
-
 class TaskBoard {
     private var tasks: [Int: WorkTask] = [:]
     private var nextID: Int = 1   
