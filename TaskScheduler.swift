@@ -42,6 +42,7 @@ class TaskBoard {
         nextID += 1
     }
     
+    }   
     func updateStatus(id: Int, newStatus: TaskStatus) {
         guard var task = tasks[id] else {
             print("Error: Task #\(id) not found.")
