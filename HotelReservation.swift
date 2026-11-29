@@ -14,7 +14,6 @@ class Hotel {
         Room(roomNumber: 202, roomType: "Deluxe", price: 2500, isBooked: false),
         Room(roomNumber: 301, roomType: "Suite", price: 5000, isBooked: false)
     ]
-
     private var reservations: [Int: String] = [:]
     func displayRooms() {
         print("\n--- Room List ---")
