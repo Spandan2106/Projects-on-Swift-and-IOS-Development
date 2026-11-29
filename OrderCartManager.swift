@@ -80,7 +80,6 @@ class ShoppingCart {
         discountPercentage = 0.0
     }
 }
-
 // Example Usage
 let laptop = Product(id: "P01", name: "MacBook Air", price: 999.0)
 let mouse = Product(id: "P02", name: "Wireless Mouse", price: 49.0)
