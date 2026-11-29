@@ -17,7 +17,6 @@ enum Priority: String, Comparable {
         return lhs.rank < rhs.rank
     }
 }
-
 enum TaskStatus: String {
     case pending = "Pending"
     case inProgress = "In Progress"
