@@ -78,7 +78,6 @@ let book = ContactBook()
 
 while true {
     print("""
-
     ===== CONTACT BOOK =====
     1. Add Contact
     2. Display Contacts
