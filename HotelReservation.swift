@@ -75,7 +75,6 @@ class Hotel {
             print("Room does not exist.")
             return
         }
-
         if !rooms[index].isBooked {
             print("Room is not booked.")
             return
