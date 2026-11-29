@@ -66,7 +66,6 @@ class Hotel {
             print("Room: \(roomNumber) | Guest: \(guest)")
         }
     }
-
     func cancelReservation() {
         print("Enter room number:")
         let roomNumber = Int(readLine() ?? "") ?? 0
