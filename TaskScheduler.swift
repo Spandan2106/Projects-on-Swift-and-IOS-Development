@@ -51,7 +51,6 @@ class TaskBoard {
         tasks[id] = task
         print("Updated Task #\(id) status to \(newStatus.rawValue).")
     }
-    
     }    
     func listTasksByPriority() {
         let sortedTasks = tasks.values.sorted { $0.priority > $1.priority }
