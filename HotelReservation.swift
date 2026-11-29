@@ -87,7 +87,6 @@ class Hotel {
         print("Reservation cancelled successfully.")
     }
 }
-
 let hotel = Hotel()
 while true {
     print("""
