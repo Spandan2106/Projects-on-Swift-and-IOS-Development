@@ -25,7 +25,6 @@ class Hotel {
             print("Room: \(room.roomNumber) | Type: \(room.roomType) | Price: ₹\(room.price) | \(status)")
         }
     }
-
     func bookRoom() {
         print("Enter room number:")
         let roomNumber = Int(readLine() ?? "") ?? 0
