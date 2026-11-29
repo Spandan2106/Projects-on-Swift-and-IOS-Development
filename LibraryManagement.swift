@@ -1,5 +1,4 @@
 import Foundation
-
 struct Book {
     var id: Int
     var title: String
