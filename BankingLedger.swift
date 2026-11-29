@@ -29,7 +29,6 @@ class BankAccount {
 
         print("Deposit successful.")
     }
-
     func withdraw() {
         print("Enter amount to withdraw:")
         let amount = Double(readLine() ?? "") ?? 0
