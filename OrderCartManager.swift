@@ -75,7 +75,6 @@ class ShoppingCart {
         print("Discount (\(Int(discountPercentage))%): -$\(String(format: "%.2f", discountAmount))")
         print("Final Total: $\(String(format: "%.2f", finalTotal))")
         print("========================\n")
-        
         print("========================\n")       
         items.removeAll()
         discountPercentage = 0.0
