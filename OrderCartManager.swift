@@ -32,7 +32,6 @@ class ShoppingCart {
         }
         print("Added \(quantity)x \(product.name) to cart.")
     }
-    
     }    
     func removeItem(productID: String) {
         if let removed = items.removeValue(forKey: productID) {
