@@ -92,7 +92,6 @@ let hotel = Hotel()
 
 while true {
     print("""
-
     ===== HOTEL RESERVATION =====
     1. Display Rooms
     2. Book Room
