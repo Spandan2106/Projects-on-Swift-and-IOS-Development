@@ -33,7 +33,6 @@ class BankAccount {
     func withdraw() {
         print("Enter amount to withdraw:")
         let amount = Double(readLine() ?? "") ?? 0
-
         if amount <= 0 {
             print("Invalid amount.")
         } else if amount > balance {
