@@ -39,7 +39,6 @@ class Hotel {
             print("Room is already booked.")
             return
         }
-
         print("Enter guest name:")
         let name = readLine() ?? ""
         if name.isEmpty {
