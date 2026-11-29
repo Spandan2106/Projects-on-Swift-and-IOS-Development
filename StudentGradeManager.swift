@@ -87,7 +87,6 @@ class StudentManager {
     }
 }
 let manager = StudentManager()
-
 while true {
     print("""
     ===== STUDENT GRADE MANAGER =====
