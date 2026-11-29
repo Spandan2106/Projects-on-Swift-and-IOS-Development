@@ -44,6 +44,7 @@ class Flight {
         print("Cancelled Booking \(bookingID) for \(passenger.name). Seat \(passenger.seatNumber) released. Refund: $\(String(format: "%.2f", refund))")
     }
     
+    }   
     func printManifest() {
         print("\n--- Flight \(flightNumber) to \(destination) ---")
         print("Available Seats: \(availableSeats.sorted().joined(separator: ", "))")
