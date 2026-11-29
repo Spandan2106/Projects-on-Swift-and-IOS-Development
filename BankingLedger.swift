@@ -84,7 +84,6 @@ while true {
     4. Transaction History
     5. Exit
     """)
-
     print("Enter choice:")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
