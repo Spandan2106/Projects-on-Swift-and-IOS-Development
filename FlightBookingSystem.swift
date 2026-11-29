@@ -39,6 +39,7 @@ class Flight {
             return
         }
         
+        }       
         availableSeats.insert(passenger.seatNumber)
         let refund = passenger.ticketPrice * 0.80 // 80% refund policy
         print("Cancelled Booking \(bookingID) for \(passenger.name). Seat \(passenger.seatNumber) released. Refund: $\(String(format: "%.2f", refund))")
