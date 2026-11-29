@@ -18,6 +18,7 @@ class Flight {
         self.availableSeats = Set(seats)
     }
     
+    }   
     func bookSeat(passengerName: String, seatNumber: String, price: Double) {
         let seat = seatNumber.uppercased()
         guard availableSeats.contains(seat) else {
