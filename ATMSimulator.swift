@@ -1,5 +1,4 @@
 import Foundation
-
 class ATM {
     private var balance: Double
     init(balance: Double) {
