@@ -10,7 +10,6 @@ struct Transaction {
     var amount: Double
     var description: String
 }
-
 class BankAccount {
     private var balance: Double = 0
     private var transactions: [Transaction] = []
