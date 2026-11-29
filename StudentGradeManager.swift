@@ -1,5 +1,4 @@
 import Foundation
-
 struct Student {
     var name: String
     var rollNumber: Int
