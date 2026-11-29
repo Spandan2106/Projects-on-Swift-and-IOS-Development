@@ -53,7 +53,6 @@ class Hotel {
 
         print("Room booked successfully for \(name).")
     }
-
     func showReservations() {
         if reservations.isEmpty {
             print("No reservations found.")
