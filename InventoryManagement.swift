@@ -48,7 +48,6 @@ class Inventory {
             print("ID: \(product.id) | Name: \(product.name) | Price: ₹\(product.price) | Stock: \(product.quantity)")
         }
     }
-
     func searchProduct() {
         print("Enter product ID:")
         let id = Int(readLine() ?? "") ?? 0
