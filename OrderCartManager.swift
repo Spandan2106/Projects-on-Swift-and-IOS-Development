@@ -53,7 +53,6 @@ class ShoppingCart {
             print("Invalid coupon code.")
         }
     }
-    
     func checkout() {
         guard !items.isEmpty else {
             print("Cart is empty. Nothing to checkout.")
