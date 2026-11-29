@@ -37,7 +37,6 @@ class Flight {
         guard let passenger = bookings.removeValue(forKey: bookingID) else {
             print("Cancellation Failed: Booking ID \(bookingID) not found.")
             return
-        }
         }       
         availableSeats.insert(passenger.seatNumber)
         let refund = passenger.ticketPrice * 0.80 // 80% refund policy
