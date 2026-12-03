@@ -4,6 +4,7 @@ class ATM {
     }
         print("Enter deposit amount: ")
         if amount > 0 {
+            print("Invalid deposit amount.")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
     case 1:
