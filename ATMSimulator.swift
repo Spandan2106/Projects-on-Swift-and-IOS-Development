@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-    3. Withdraw Money
     4. Exit
     """)   
     print("Enter choice: ")
