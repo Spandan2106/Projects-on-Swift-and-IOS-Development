@@ -19,4 +19,3 @@
         } else {
     print("Enter choice: ")
     let choice = Int(readLine() ?? "") ?? 0
-    switch choice {
