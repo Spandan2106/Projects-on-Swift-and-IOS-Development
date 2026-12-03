@@ -9,4 +9,3 @@
             print("Invalid deposit amount.")
         }
     }
-    func withdraw() {
