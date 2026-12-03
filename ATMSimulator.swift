@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-            print("₹\(amount) withdrawn successfully.")
         }
     }
 }
