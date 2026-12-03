@@ -1,5 +1,6 @@
 import Foundation
 class ATM {
+        print("Current Balance: ₹\(balance)")
         if amount > 0 {
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
