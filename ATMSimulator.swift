@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-}
 let atm = ATM(balance: 10000)
 while true {
     print("""
