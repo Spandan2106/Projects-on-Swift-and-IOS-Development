@@ -1,5 +1,6 @@
 import Foundation
 class ATM {
+        if amount > 0 {
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
     case 1:
