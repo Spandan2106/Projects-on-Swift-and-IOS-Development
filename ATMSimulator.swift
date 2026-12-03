@@ -1,4 +1,3 @@
-    func checkBalance() {
         print("Current Balance: ₹\(balance)")
     }
     func deposit() {
