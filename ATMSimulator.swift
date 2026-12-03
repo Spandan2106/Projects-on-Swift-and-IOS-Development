@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-    4. Exit
     """)   
     print("Enter choice: ")
     let choice = Int(readLine() ?? "") ?? 0
