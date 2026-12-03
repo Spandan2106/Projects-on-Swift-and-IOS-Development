@@ -11,4 +11,3 @@
     }
     func withdraw() {
         print("Enter withdrawal amount: ")
-        let amount = Double(readLine() ?? "") ?? 0
