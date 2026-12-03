@@ -43,4 +43,3 @@ while true {
     switch choice {
     case 1:
         atm.checkBalance()
-    case 2:
