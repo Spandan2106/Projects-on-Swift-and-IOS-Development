@@ -1,3 +1,4 @@
+import Foundation
 class ATM {
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
