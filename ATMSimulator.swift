@@ -5,4 +5,3 @@
         if amount > 0 {
             balance += amount
             print("₹\(amount) deposited successfully.")
-        } else {
