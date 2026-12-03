@@ -2,6 +2,7 @@ import Foundation
 class ATM {
     private var balance: Double
     init(balance: Double) {
+    func checkBalance() {
         print("Current Balance: ₹\(balance)")
     }
     func deposit() {
