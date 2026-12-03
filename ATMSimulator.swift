@@ -2,4 +2,3 @@
     func deposit() {
         print("Enter deposit amount: ")
         let amount = Double(readLine() ?? "") ?? 0
-        if amount > 0 {
