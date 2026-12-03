@@ -1,5 +1,6 @@
 import Foundation
 class ATM {
+    init(balance: Double) {
         print("Current Balance: ₹\(balance)")
     }
     func deposit() {
