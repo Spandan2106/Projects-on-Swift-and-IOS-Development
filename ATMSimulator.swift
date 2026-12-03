@@ -1,3 +1,4 @@
+        atm.deposit()
     case 3:
         atm.withdraw()
     case 4:
