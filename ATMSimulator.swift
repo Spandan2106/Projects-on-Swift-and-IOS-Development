@@ -44,4 +44,3 @@ while true {
     case 1:
         atm.checkBalance()
     case 2:
-        atm.deposit()
