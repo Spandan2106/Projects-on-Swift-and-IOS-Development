@@ -10,4 +10,3 @@
         }
     }
     func withdraw() {
-        print("Enter withdrawal amount: ")
