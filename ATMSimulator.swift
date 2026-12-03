@@ -1,3 +1,4 @@
+        atm.withdraw()
     case 4:
         print("Thank you for using the ATM.")
         break
