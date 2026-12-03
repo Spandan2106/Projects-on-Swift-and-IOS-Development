@@ -17,7 +17,6 @@
         } else if amount > balance {
             print("Insufficient balance.")
         } else {
-            balance -= amount
     print("Enter choice: ")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
