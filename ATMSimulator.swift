@@ -54,4 +54,3 @@ while true {
         print("Invalid choice.")
     }
     if choice == 4 {
-    }
