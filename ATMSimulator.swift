@@ -7,4 +7,3 @@
             print("₹\(amount) deposited successfully.")
         } else {
             print("Invalid deposit amount.")
-        }
