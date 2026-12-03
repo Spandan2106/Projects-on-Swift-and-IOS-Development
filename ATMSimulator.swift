@@ -1,6 +1,3 @@
-class ATM {
-    private var balance: Double
-    init(balance: Double) {
         self.balance = balance
     }
     func checkBalance() {
