@@ -51,4 +51,3 @@ while true {
         print("Thank you for using the ATM.")
         break
     default:
-        print("Invalid choice.")
