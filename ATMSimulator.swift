@@ -8,4 +8,3 @@
         } else {
             print("Invalid deposit amount.")
         }
-    }
