@@ -17,4 +17,3 @@
         } else if amount > balance {
             print("Insufficient balance.")
         } else {
-    print("Enter choice: ")
