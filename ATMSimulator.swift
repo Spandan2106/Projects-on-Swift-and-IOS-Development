@@ -3,6 +3,7 @@ class ATM {
         print("Current Balance: ₹\(balance)")
     }
         print("Enter deposit amount: ")
+        let amount = Double(readLine() ?? "") ?? 0
         if amount > 0 {
             print("Invalid deposit amount.")
     let choice = Int(readLine() ?? "") ?? 0
