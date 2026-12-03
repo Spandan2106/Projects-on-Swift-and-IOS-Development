@@ -7,6 +7,7 @@ class ATM {
         if amount > 0 {
             balance += amount
             print("Invalid deposit amount.")
+        print("Enter withdrawal amount: ")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
     case 1:
