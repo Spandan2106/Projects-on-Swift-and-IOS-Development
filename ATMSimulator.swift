@@ -19,6 +19,27 @@ class ATM {
     }
     func withdraw() {
         print("Enter withdrawal amount: ")
+        let amount = Double(readLine() ?? "") ?? 0
+        if amount <= 0 {
+            print("Invalid amount.")
+        } else if amount > balance {
+            print("Insufficient balance.")
+        } else {
+            balance -= amount
+            print("₹\(amount) withdrawn successfully.")
+        }
+    }
+}
+let atm = ATM(balance: 10000)
+while true {
+    print("""
+    ===== ATM MENU =====
+    1. Check Balance
+    2. Deposit Money
+    3. Withdraw Money
+    4. Exit
+    """)   
+    print("Enter choice: ")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
     case 1:
