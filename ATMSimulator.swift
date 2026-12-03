@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-    ===== ATM MENU =====
     1. Check Balance
     2. Deposit Money
     3. Withdraw Money
