@@ -15,4 +15,3 @@
         if amount <= 0 {
             print("Invalid amount.")
         } else if amount > balance {
-            print("Insufficient balance.")
