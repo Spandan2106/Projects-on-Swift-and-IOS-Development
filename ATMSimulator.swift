@@ -18,7 +18,6 @@
             print("Insufficient balance.")
         } else {
             balance -= amount
-while true {
     print("""
     ===== ATM MENU =====
     1. Check Balance
