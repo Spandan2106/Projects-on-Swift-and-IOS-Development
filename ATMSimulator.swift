@@ -4,4 +4,3 @@
         let amount = Double(readLine() ?? "") ?? 0
         if amount > 0 {
             balance += amount
-            print("₹\(amount) deposited successfully.")
