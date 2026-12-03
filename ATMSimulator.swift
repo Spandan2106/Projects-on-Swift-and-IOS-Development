@@ -42,4 +42,3 @@ while true {
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
     case 1:
-        atm.checkBalance()
