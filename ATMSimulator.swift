@@ -2,6 +2,8 @@ import Foundation
 class ATM {
     private var balance: Double
     init(balance: Double) {
+        self.balance = balance
+    }
     func checkBalance() {
         print("Current Balance: ₹\(balance)")
     }
@@ -10,8 +12,12 @@ class ATM {
         let amount = Double(readLine() ?? "") ?? 0
         if amount > 0 {
             balance += amount
+            print("₹\(amount) deposited successfully.")
+        } else {
             print("Invalid deposit amount.")
+        }
     }
+    func withdraw() {
         print("Enter withdrawal amount: ")
     let choice = Int(readLine() ?? "") ?? 0
     switch choice {
